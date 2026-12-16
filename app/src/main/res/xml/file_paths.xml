@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Encoded event clips live in filesDir/events/mp4; only that tree is shareable. -->
+    <files-path name="events" path="events/" />
+</paths>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Same light grey as AppColors.bg, so anything behind a punch hole / notch matches the app. -->
+    <color name="window_bg">#FFF4F5F6</color>
+</resources>

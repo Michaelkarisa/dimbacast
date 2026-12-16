@@ -1,0 +1,411 @@
+{
+ "success": true,
+ "message": "Match fetched successfully",
+ "data": {
+  "id": "49c29277-1de5-44b3-a62f-06d976bcb614",
+  "slug": "6Ulinzi&Stars&VS&Kakamega&Homeboyz&2026-08-29&12:41:44",
+  "league": {
+   "id": "32991608-14b4-4d87-a37b-c963e46e465c",
+   "name": "FKF Premier League",
+   "url": "",
+   "animation_url": ""
+  },
+  "date": "2026-08-22",
+  "time": "12:41",
+  "stadium": "Ruaraka Grounds",
+  "status": "completed",
+  "views": 1273000,
+  "camera": 12,
+  "quality": 1080,
+  "type": "Football",
+  "author": {
+   "id": "919ac416-fa1d-4b17-8f0b-2d8f81b44095",
+   "name": "Michael Karisa"
+  },
+  "referee": {
+   "id": "628b2dca-3f93-4679-81fd-898f46a2d099",
+   "name": "Bernard Kiplimo",
+   "url": ""
+  },
+  "homeTeam": {
+   "id": "28984c06-efbb-43f4-bffd-cf115bc750cb",
+   "name": "Kakamega Homeboyz",
+   "managers": [
+    {
+     "id": "3fffc286-bb67-4ae8-b8a6-a6c5c9c3e843",
+     "name": "Francis Kimanzi",
+     "role": "Head Coach",
+     "url": ""
+    }
+   ],
+   "formation": "4-3-3",
+   "url": "",
+   "color": 16711680,
+   "possession": 40,
+   "displayName": "",
+   "startingPlayers": [
+    {
+     "id": "89237c3c-5271-4f40-88b6-cc3976bf1346",
+     "name": "Ian Otieno",
+     "number": 1,
+     "position": "GK",
+     "team": "Kakamega Homeboyz",
+     "lineup_id": "be42fbf3-36bd-4a01-8244-7ac2514ea7d4",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    },
+    {
+     "id": "41633d4b-ff4f-40f6-a3f6-a641e249a712",
+     "name": "Austine Odhiambo",
+     "number": 11,
+     "position": "LW",
+     "team": "Kakamega Homeboyz",
+     "lineup_id": "39a86d15-aae1-4371-8a41-847ddf81d744",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    },
+    {
+     "id": "5cacc3e0-3a44-4958-841c-6dd5c5ee2665",
+     "name": "Johnstone Omurwa",
+     "number": 17,
+     "position": "CF",
+     "team": "Kakamega Homeboyz",
+     "lineup_id": "dc8915d0-a003-4760-8dab-07aecd76670f",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    },
+    {
+     "id": "39f24712-5248-44e9-adc7-913874a901f7",
+     "name": "Dennis Nganga",
+     "number": 2,
+     "position": "RB",
+     "team": "Kakamega Homeboyz",
+     "lineup_id": "38084adc-4dc2-4d73-a8c1-4ef3807892fc",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    },
+    {
+     "id": "72f28032-e95e-49d8-9150-91837c19b403",
+     "name": "Shami Kibwana",
+     "number": 5,
+     "position": "CB",
+     "team": "Kakamega Homeboyz",
+     "lineup_id": "3e835237-c9b7-43df-9216-f76f286394d8",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    },
+    {
+     "id": "3d6427a9-7c5f-4ee7-afde-c5eee202ffd1",
+     "name": "Dennis Odongo",
+     "number": 20,
+     "position": "LWB",
+     "team": "Kakamega Homeboyz",
+     "lineup_id": "dfb27ce8-b7d6-446c-a317-98c5ce768561",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    },
+    {
+     "id": "4f43717f-f525-42ff-924e-4321dd7ecd76",
+     "name": "Bernard Mangoli",
+     "number": 3,
+     "position": "LB",
+     "team": "Kakamega Homeboyz",
+     "lineup_id": "95a3e8ff-7d00-444a-aae9-1c307d85a2ba",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    },
+    {
+     "id": "54a47859-aa5d-42b4-af70-b08910cf8954",
+     "name": "Derrick Otanga",
+     "number": 4,
+     "position": "CDM",
+     "team": "Kakamega Homeboyz",
+     "lineup_id": "70bbae25-a433-4bdd-b4d5-9d185a4795c3",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    },
+    {
+     "id": "28b0a843-fd30-4711-87bc-118b3c614e0b",
+     "name": "Gilbert Wandera",
+     "number": 18,
+     "position": "CM",
+     "team": "Kakamega Homeboyz",
+     "lineup_id": "5abcd84b-daf9-4a32-83ae-73f97273fb4b",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    },
+    {
+     "id": "8812011f-6e76-4924-acef-9465909de024",
+     "name": "Brian Wekesa",
+     "number": 19,
+     "position": "RCB",
+     "team": "Kakamega Homeboyz",
+     "lineup_id": "00a80879-7c71-4bca-8ba4-a6e335f04a7d",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    },
+    {
+     "id": "8080c969-0859-4e27-883d-1962d1c38380",
+     "name": "Moses Mudavadi",
+     "number": 6,
+     "position": "LCB",
+     "team": "Kakamega Homeboyz",
+     "lineup_id": "49b9720e-bbd9-4c84-907a-c0255f215673",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    }
+   ],
+   "substitutes": [
+    {
+     "id": "bdc5032f-5992-49be-a67f-9fcfe5d955cf",
+     "name": "Vincent Oburu",
+     "number": 16,
+     "position": "GK",
+     "team": "Kakamega Homeboyz",
+     "lineup_id": "efe8e477-fa4a-4ca2-b7a0-656baeed32bc",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    },
+    {
+     "id": "a22d567f-c163-4b44-a42b-663136702790",
+     "name": "Henry Meja",
+     "number": 8,
+     "position": "CM",
+     "team": "Kakamega Homeboyz",
+     "lineup_id": "0410a80f-2c0f-4b3c-8f00-a3bbecdb3656",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    },
+    {
+     "id": "92f97374-1a56-4865-b7bd-648789a4fdf2",
+     "name": "Kelvin Egessa",
+     "number": 14,
+     "position": "RCM",
+     "team": "Kakamega Homeboyz",
+     "lineup_id": "ec8370de-056a-4d24-a8ad-231cc10d76f5",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    },
+    {
+     "id": "8ea186f8-1af3-4d95-a3ea-e70e5b6343f3",
+     "name": "Allan Masika",
+     "number": 21,
+     "position": "SS",
+     "team": "Kakamega Homeboyz",
+     "lineup_id": "77b36787-7df2-4699-99da-30919117d723",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    }
+   ],
+   "goals": 1
+  },
+  "awayTeam": {
+   "id": "3ff41ac2-9206-402b-aa8a-01224920e8fc",
+   "name": "Ulinzi Stars",
+   "managers": [
+    {
+     "id": "03cfde98-1553-4b8d-ad9d-6dcdcf5ce4ca",
+     "name": "Sammy Omollo",
+     "role": "Head Coach",
+     "url": ""
+    },
+    {
+     "id": "7eaa3241-15ac-4d78-a705-e9d71b110ac2",
+     "name": "Benjamin Nyangweso",
+     "role": "Assistant Coach",
+     "url": ""
+    }
+   ],
+   "formation": "4-4-2",
+   "url": "",
+   "color": 32896,
+   "possession": 60,
+   "displayName": "",
+   "startingPlayers": [
+    {
+     "id": "30f280ac-902c-4cb1-9288-724ddfd68fc9",
+     "name": "Ezekiel Owade",
+     "number": 1,
+     "position": "GK",
+     "team": "Ulinzi Stars",
+     "lineup_id": "0e0d8356-1eae-477d-be5f-fb5b3372ef17",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    },
+    {
+     "id": "bafe755d-35a6-48df-8413-167c6f453264",
+     "name": "Philip Mayieka",
+     "number": 7,
+     "position": "RW",
+     "team": "Ulinzi Stars",
+     "lineup_id": "169d8a36-8840-492e-a854-e8ba31dde99c",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    },
+    {
+     "id": "af6e2297-d1ef-4c93-997a-4d5deda3db07",
+     "name": "Moses Mudde",
+     "number": 11,
+     "position": "LW",
+     "team": "Ulinzi Stars",
+     "lineup_id": "650a02c1-7562-46f4-a41a-7f70d9594b1d",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    },
+    {
+     "id": "a014c241-9caf-447f-9350-a77e5abae546",
+     "name": "George Odhiambo",
+     "number": 9,
+     "position": "ST",
+     "team": "Ulinzi Stars",
+     "lineup_id": "ead227d7-b419-425e-a76d-e15ccddd6cc8",
+     "card": "None",
+     "isCaptain": true,
+     "url": null
+    },
+    {
+     "id": "59dbdfa3-3b20-4f97-a1ad-700cd6dcb8e6",
+     "name": "Boniface Otieno",
+     "number": 5,
+     "position": "CB",
+     "team": "Ulinzi Stars",
+     "lineup_id": "d97160a1-a725-4298-90f7-d168d7d99d07",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    },
+    {
+     "id": "ad412961-c529-4535-aef3-1c5976578190",
+     "name": "Joseph Onyango",
+     "number": 20,
+     "position": "LWB",
+     "team": "Ulinzi Stars",
+     "lineup_id": "edf018a1-2992-4ec4-a758-6307da1f4e72",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    },
+    {
+     "id": "c8e3b9ea-1fd2-41b1-b4fd-94ef82b421a0",
+     "name": "Samuel Waweru",
+     "number": 17,
+     "position": "CM",
+     "team": "Ulinzi Stars",
+     "lineup_id": "5c46132a-ebba-4219-b607-2aaed9458ea0",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    },
+    {
+     "id": "a85551cb-8c11-4154-9a7a-52922d61c746",
+     "name": "Victor Majid",
+     "number": 8,
+     "position": "CM",
+     "team": "Ulinzi Stars",
+     "lineup_id": "d08186a5-2955-4020-bc00-5eb5b5e47a88",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    },
+    {
+     "id": "9c82c751-e5dd-46d9-b379-d89d0104eba0",
+     "name": "Kennedy Owino",
+     "number": 14,
+     "position": "RCM",
+     "team": "Ulinzi Stars",
+     "lineup_id": "24f6f578-b20b-4342-80fd-69a4be5682e6",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    },
+    {
+     "id": "85540533-eef5-4ca1-b7ba-18508318555c",
+     "name": "Brian Otieno",
+     "number": 18,
+     "position": "RCB",
+     "team": "Ulinzi Stars",
+     "lineup_id": "2930d531-ef83-405b-b733-5609c0fddbac",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    },
+    {
+     "id": "0eb3be8b-faf5-4989-9307-a229f43c453a",
+     "name": "Kelvin Mumo",
+     "number": 21,
+     "position": "SS",
+     "team": "Ulinzi Stars",
+     "lineup_id": "e6788e8c-8bb0-4589-a44d-e939fceb42ef",
+     "card": "Red",
+     "isCaptain": false,
+     "url": null
+    }
+   ],
+   "substitutes": [
+    {
+     "id": "ce9cd617-280d-4cdc-8fff-7d6916c4f43b",
+     "name": "Felix Oluoch",
+     "number": 16,
+     "position": "GK",
+     "team": "Ulinzi Stars",
+     "lineup_id": "bfeb4801-9ac2-44f5-9b30-5985a55af1ea",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    },
+    {
+     "id": "dae74df3-37ce-4283-92ec-c4ca18458081",
+     "name": "Fred Nkata",
+     "number": 19,
+     "position": "CF",
+     "team": "Ulinzi Stars",
+     "lineup_id": "bd3b047c-9fea-4d6c-a802-6233a5a87bd9",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    },
+    {
+     "id": "cbcb0f86-46ec-4ba2-80e5-538fe5bf935c",
+     "name": "Oliver Maloba",
+     "number": 3,
+     "position": "LB",
+     "team": "Ulinzi Stars",
+     "lineup_id": "0e341a6c-9bce-4856-a21d-fc38a8453c5b",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    },
+    {
+     "id": "d577a1e8-85c0-42bb-ba64-0bf5fe31b4d1",
+     "name": "Michael Kibwage",
+     "number": 6,
+     "position": "LCB",
+     "team": "Ulinzi Stars",
+     "lineup_id": "f5b37b7e-68ae-4b9b-a347-ff654fbe1fa8",
+     "card": "None",
+     "isCaptain": false,
+     "url": null
+    }
+   ],
+   "goals": 1
+  }
+ }
+}
